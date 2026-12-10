@@ -207,7 +207,7 @@ PRIVACY = {
 <ul>
 <li>Your name, email address or phone number.</li>
 <li>Your location.</li>
-<li>Usage analytics, behavioural tracking or crash reports.</li>
+<li>Usage analytics, behavioral tracking or crash reports.</li>
 <li>Your device's advertising identifier (the app shows no ads and never asks for tracking permission).</li>
 <li>Contacts, photos, files, messages or calendar data.</li>
 </ul>
