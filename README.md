@@ -1,11 +1,5 @@
-# Reliku support site
+# reliku-support (moved)
 
-Landing, support and privacy pages for Reliku, served by GitHub Pages at
-https://joamafer.github.io/reliku-support/.
-
-Spanish lives at the root (`index.html`, `soporte.html`, `privacidad.html`),
-English under `en/` (`index.html`, `support.html`, `privacy.html`).
-
-All text is in `build.py`; edit it there and run `python3 build.py`, then
-commit the generated HTML. Set `APP_STORE_URL` in `build.py` once the app
-has its App Store id.
+The Reliku support and privacy pages now live at https://reliku.app and are
+built from `site/build.py` in the `reliku` repo. The pages here only redirect
+there, so links to joamafer.github.io/reliku-support keep working.
